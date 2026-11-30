@@ -10,8 +10,8 @@ y_sort_enabled = true
 offset_right = 1939.0
 offset_bottom = 1084.0
 
-[node name="Player" parent="ColorRect" instance=ExtResource("1_3cish")]
-position = Vector2(954, 508)
+[node name="Player" parent="." instance=ExtResource("1_3cish")]
+position = Vector2(1087, 347)
 
 [node name="PineTree" parent="." instance=ExtResource("2_y3pti")]
 position = Vector2(307, 764)
@@ -20,7 +20,7 @@ position = Vector2(307, 764)
 position = Vector2(294, 271)
 
 [node name="PineTree3" parent="." instance=ExtResource("2_y3pti")]
-position = Vector2(1333, 271)
+position = Vector2(1315, 294)
 
 [node name="PineTree4" parent="." instance=ExtResource("2_y3pti")]
 position = Vector2(1468, 284)

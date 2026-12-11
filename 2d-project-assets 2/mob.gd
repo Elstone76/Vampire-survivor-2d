@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+signal died
+
 var health = 3
 
 @onready var player = get_node("/root/Game/Player")
@@ -20,6 +22,7 @@ func take_damage():
 	%Slime.play_hurt()
 	
 	if health <= 0:
+		died.emit()
 		queue_free()
 		
 		const SMOKE_SCENE = preload("uid://dhmhmrth6rdce")

@@ -58,12 +58,47 @@ position = Vector2(1408, 199)
 [node name="PineTree8" parent="." unique_id=511560521 instance=ExtResource("2_y3pti")]
 position = Vector2(1707, 562)
 
+[node name="PineTree9" parent="." unique_id=66278975 instance=ExtResource("2_y3pti")]
+position = Vector2(596, 539)
+
+[node name="PineTree10" parent="." unique_id=1740575635 instance=ExtResource("2_y3pti")]
+position = Vector2(1692, 926)
+
+[node name="PineTree11" parent="." unique_id=250642233 instance=ExtResource("2_y3pti")]
+position = Vector2(545, 1015)
+
+[node name="PineTree12" parent="." unique_id=232646343 instance=ExtResource("2_y3pti")]
+position = Vector2(1785, 195)
+
+[node name="PineTree13" parent="." unique_id=53173525 instance=ExtResource("2_y3pti")]
+position = Vector2(103, 455)
+
+[node name="PineTree14" parent="." unique_id=1128006533 instance=ExtResource("2_y3pti")]
+position = Vector2(1174, 1359)
+
+[node name="PineTree15" parent="." unique_id=1993639648 instance=ExtResource("2_y3pti")]
+position = Vector2(2357, 562)
+
 [node name="Timer" type="Timer" parent="." unique_id=571499498]
 wait_time = 0.3
 autostart = true
 
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1897178984]
+
+[node name="KillLabel" type="Label" parent="HUD" unique_id=1597689188]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 30)
+offset_left = 821.0
+offset_top = 2.0
+offset_right = 1005.0
+offset_bottom = 57.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Kills: 0/30"
+
 [node name="GameOver" type="CanvasLayer" parent="." unique_id=524997490]
 unique_name_in_owner = true
+process_mode = 3
 visible = false
 
 [node name="ColorRect" type="ColorRect" parent="GameOver" unique_id=774406102]
@@ -97,6 +132,43 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 100
 text = "PLAY AGAIN"
 
+[node name="WinScreen" type="CanvasLayer" parent="." unique_id=1441556803]
+unique_name_in_owner = true
+process_mode = 3
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="WinScreen" unique_id=149571797]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5137255)
+
+[node name="CenterContainer" type="CenterContainer" parent="WinScreen/ColorRect" unique_id=1113345408]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WinScreen/ColorRect/CenterContainer" unique_id=1618981340]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="WinScreen/ColorRect/CenterContainer/VBoxContainer" unique_id=689699833]
+layout_mode = 2
+theme_override_font_sizes/font_size = 150
+text = "YOU WIN!"
+
+[node name="Play Again" type="Button" parent="WinScreen/ColorRect/CenterContainer/VBoxContainer" unique_id=2119882310]
+process_mode = 3
+custom_minimum_size = Vector2(220, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "PLAY AGAIN"
+
 [connection signal="health_depleted" from="Player" to="." method="_on_player_health_depleted"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="GameOver/ColorRect/CenterContainer/VBoxContainer/Play Again" to="." method="_on_play_again_pressed"]
+[connection signal="pressed" from="WinScreen/ColorRect/CenterContainer/VBoxContainer/Play Again" to="." method="_on_play_again_pressed"]

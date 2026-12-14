@@ -35,10 +35,10 @@ offset_bottom = 1084.0
 position = Vector2(1065, 500)
 
 [node name="PineTree" parent="." unique_id=1492455870 instance=ExtResource("2_y3pti")]
-position = Vector2(307, 764)
+position = Vector2(299, 959)
 
 [node name="PineTree2" parent="." unique_id=459152146 instance=ExtResource("2_y3pti")]
-position = Vector2(294, 271)
+position = Vector2(223, 462)
 
 [node name="PineTree3" parent="." unique_id=1995346964 instance=ExtResource("2_y3pti")]
 position = Vector2(1315, 294)
@@ -65,19 +65,202 @@ position = Vector2(596, 539)
 position = Vector2(1692, 926)
 
 [node name="PineTree11" parent="." unique_id=250642233 instance=ExtResource("2_y3pti")]
-position = Vector2(545, 1015)
+position = Vector2(664, 949)
 
 [node name="PineTree12" parent="." unique_id=232646343 instance=ExtResource("2_y3pti")]
 position = Vector2(1785, 195)
 
 [node name="PineTree13" parent="." unique_id=53173525 instance=ExtResource("2_y3pti")]
-position = Vector2(103, 455)
+position = Vector2(-99, 475)
 
 [node name="PineTree14" parent="." unique_id=1128006533 instance=ExtResource("2_y3pti")]
-position = Vector2(1174, 1359)
+position = Vector2(1729, 1531)
 
 [node name="PineTree15" parent="." unique_id=1993639648 instance=ExtResource("2_y3pti")]
-position = Vector2(2357, 562)
+position = Vector2(2751, 14)
+
+[node name="PineTree16" parent="." unique_id=502143212 instance=ExtResource("2_y3pti")]
+position = Vector2(413, 1893)
+
+[node name="PineTree17" parent="." unique_id=1135922027 instance=ExtResource("2_y3pti")]
+position = Vector2(2015, 1247)
+
+[node name="PineTree18" parent="." unique_id=1706346518 instance=ExtResource("2_y3pti")]
+position = Vector2(-566, 508)
+
+[node name="PineTree19" parent="." unique_id=428729411 instance=ExtResource("2_y3pti")]
+position = Vector2(1261, -102)
+
+[node name="PineTree20" parent="." unique_id=626247807 instance=ExtResource("2_y3pti")]
+position = Vector2(1689, -116)
+
+[node name="PineTree21" parent="." unique_id=1086627941 instance=ExtResource("2_y3pti")]
+position = Vector2(988, -113)
+
+[node name="PineTree22" parent="." unique_id=632899870 instance=ExtResource("2_y3pti")]
+position = Vector2(-241, 823)
+
+[node name="PineTree23" parent="." unique_id=1156345227 instance=ExtResource("2_y3pti")]
+position = Vector2(621, -239)
+
+[node name="PineTree24" parent="." unique_id=1604173485 instance=ExtResource("2_y3pti")]
+position = Vector2(146, -227)
+
+[node name="PineTree25" parent="." unique_id=169122348 instance=ExtResource("2_y3pti")]
+position = Vector2(135, 76)
+
+[node name="PineTree26" parent="." unique_id=1052224793 instance=ExtResource("2_y3pti")]
+position = Vector2(488, 140)
+
+[node name="PineTree27" parent="." unique_id=635879457 instance=ExtResource("2_y3pti")]
+position = Vector2(1378, 1359)
+
+[node name="PineTree28" parent="." unique_id=1105106484 instance=ExtResource("2_y3pti")]
+position = Vector2(2115, 2089)
+
+[node name="PineTree29" parent="." unique_id=670515331 instance=ExtResource("2_y3pti")]
+position = Vector2(2186, 34)
+
+[node name="PineTree30" parent="." unique_id=519618906 instance=ExtResource("2_y3pti")]
+position = Vector2(-747, 1105)
+
+[node name="PineTree31" parent="." unique_id=1213326140 instance=ExtResource("2_y3pti")]
+position = Vector2(872, -690)
+
+[node name="PineTree32" parent="." unique_id=385136286 instance=ExtResource("2_y3pti")]
+position = Vector2(1322, -923)
+
+[node name="PineTree33" parent="." unique_id=1798905889 instance=ExtResource("2_y3pti")]
+position = Vector2(1946, -827)
+
+[node name="PineTree34" parent="." unique_id=1169177997 instance=ExtResource("2_y3pti")]
+position = Vector2(1158, -443)
+
+[node name="PineTree35" parent="." unique_id=1427541878 instance=ExtResource("2_y3pti")]
+position = Vector2(281, -981)
+
+[node name="PineTree36" parent="." unique_id=1807565145 instance=ExtResource("2_y3pti")]
+position = Vector2(0, -517)
+
+[node name="PineTree37" parent="." unique_id=244254274 instance=ExtResource("2_y3pti")]
+position = Vector2(-428, -309)
+
+[node name="PineTree38" parent="." unique_id=1927603520 instance=ExtResource("2_y3pti")]
+position = Vector2(-371, 102)
+
+[node name="PineTree39" parent="." unique_id=317713321 instance=ExtResource("2_y3pti")]
+position = Vector2(-890, 73)
+
+[node name="PineTree40" parent="." unique_id=67458351 instance=ExtResource("2_y3pti")]
+position = Vector2(-1150, 575)
+
+[node name="PineTree41" parent="." unique_id=643051920 instance=ExtResource("2_y3pti")]
+position = Vector2(142, 1513)
+
+[node name="PineTree42" parent="." unique_id=939985998 instance=ExtResource("2_y3pti")]
+position = Vector2(792, 1408)
+
+[node name="PineTree43" parent="." unique_id=1974904439 instance=ExtResource("2_y3pti")]
+position = Vector2(2502, 1790)
+
+[node name="PineTree44" parent="." unique_id=355822555 instance=ExtResource("2_y3pti")]
+position = Vector2(3114, 1540)
+
+[node name="PineTree45" parent="." unique_id=442353268 instance=ExtResource("2_y3pti")]
+position = Vector2(3276, 976)
+
+[node name="PineTree46" parent="." unique_id=379920919 instance=ExtResource("2_y3pti")]
+position = Vector2(2366, 719)
+
+[node name="PineTree47" parent="." unique_id=642129897 instance=ExtResource("2_y3pti")]
+position = Vector2(2793, 716)
+
+[node name="PineTree48" parent="." unique_id=1249240309 instance=ExtResource("2_y3pti")]
+position = Vector2(3188, 516)
+
+[node name="PineTree49" parent="." unique_id=569051353 instance=ExtResource("2_y3pti")]
+position = Vector2(3098, -1)
+
+[node name="PineTree50" parent="." unique_id=1623709151 instance=ExtResource("2_y3pti")]
+position = Vector2(2388, -260)
+
+[node name="PineTree51" parent="." unique_id=271598830 instance=ExtResource("2_y3pti")]
+position = Vector2(3461, 276)
+
+[node name="PineTree52" parent="." unique_id=1975971633 instance=ExtResource("2_y3pti")]
+position = Vector2(2697, -667)
+
+[node name="PineTree53" parent="." unique_id=636124644 instance=ExtResource("2_y3pti")]
+position = Vector2(2476, -1158)
+
+[node name="PineTree54" parent="." unique_id=863153474 instance=ExtResource("2_y3pti")]
+position = Vector2(1676, -1521)
+
+[node name="PineTree55" parent="." unique_id=129674308 instance=ExtResource("2_y3pti")]
+position = Vector2(969, -998)
+
+[node name="PineTree56" parent="." unique_id=657296138 instance=ExtResource("2_y3pti")]
+position = Vector2(649, -1267)
+
+[node name="PineTree57" parent="." unique_id=2115759252 instance=ExtResource("2_y3pti")]
+position = Vector2(141, -1392)
+
+[node name="PineTree58" parent="." unique_id=502979836 instance=ExtResource("2_y3pti")]
+position = Vector2(-651, -1101)
+
+[node name="PineTree59" parent="." unique_id=1671584852 instance=ExtResource("2_y3pti")]
+position = Vector2(-1282, -273)
+
+[node name="PineTree60" parent="." unique_id=496466020 instance=ExtResource("2_y3pti")]
+position = Vector2(-1242, 1491)
+
+[node name="PineTree61" parent="." unique_id=311174405 instance=ExtResource("2_y3pti")]
+position = Vector2(1071, 2003)
+
+[node name="PineTree62" parent="." unique_id=936214483 instance=ExtResource("2_y3pti")]
+position = Vector2(1522, 2196)
+
+[node name="PineTree63" parent="." unique_id=556988461 instance=ExtResource("2_y3pti")]
+position = Vector2(3374, 2006)
+
+[node name="PineTree64" parent="." unique_id=569665016 instance=ExtResource("2_y3pti")]
+position = Vector2(3898, 860)
+
+[node name="PineTree65" parent="." unique_id=2060983507 instance=ExtResource("2_y3pti")]
+position = Vector2(3741, -362)
+
+[node name="PineTree66" parent="." unique_id=1169441217 instance=ExtResource("2_y3pti")]
+position = Vector2(3187, -1125)
+
+[node name="PineTree67" parent="." unique_id=296972247 instance=ExtResource("2_y3pti")]
+position = Vector2(2592, -1607)
+
+[node name="PineTree68" parent="." unique_id=678942087 instance=ExtResource("2_y3pti")]
+position = Vector2(1471, -1938)
+
+[node name="PineTree69" parent="." unique_id=1294613076 instance=ExtResource("2_y3pti")]
+position = Vector2(729, -1658)
+
+[node name="PineTree70" parent="." unique_id=2136202869 instance=ExtResource("2_y3pti")]
+position = Vector2(-122, -1694)
+
+[node name="PineTree71" parent="." unique_id=33742805 instance=ExtResource("2_y3pti")]
+position = Vector2(-856, -655)
+
+[node name="PineTree72" parent="." unique_id=225143902 instance=ExtResource("2_y3pti")]
+position = Vector2(-1523, 451)
+
+[node name="PineTree73" parent="." unique_id=690268520 instance=ExtResource("2_y3pti")]
+position = Vector2(-516, 1937)
+
+[node name="PineTree74" parent="." unique_id=1608530808 instance=ExtResource("2_y3pti")]
+position = Vector2(353, 2134)
+
+[node name="PineTree75" parent="." unique_id=49154101 instance=ExtResource("2_y3pti")]
+position = Vector2(353, 2134)
+
+[node name="PineTree76" parent="." unique_id=430705286 instance=ExtResource("2_y3pti")]
+position = Vector2(-1478, -1157)
 
 [node name="Timer" type="Timer" parent="." unique_id=571499498]
 wait_time = 0.3
